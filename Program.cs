@@ -10,6 +10,7 @@ var day = int.Parse(args[0]);
 Solver solver = day switch
 {
   1 => new Day1(),
+  2 => new Day2(),
   _ => throw new ArgumentException("That day is not implemented")
 };
 
